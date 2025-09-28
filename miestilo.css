@@ -1,0 +1,81 @@
+/*Establece estilo a la cabecera*/
+header{
+    background-color:rgb(194, 149, 2); /*color del fondo de la cabecera*/
+    padding: 1%; /*espacio interno*/
+    text-align: center; /*alineacion del texto*/
+    border-top: 10px solid rgb(0, 0, 0); /*color del borde*/
+    border-bottom:  10px solid rgb(0, 0, 0); /*color y ancho del borde*/
+    color:rgb(0, 0, 0)/*color del texto*/
+}
+
+/*establece estilo a la imagen*/
+.imagen-intine{
+    width: 100px; /*ancho de la imagen*/
+    height: auto; /*alto de la imagen que se adapta a lo ancho*/
+    float: right; /*ubicacion de la imagen*/
+    display: inline; /*se muestra en la misma linea que la cabecera*/
+    margin-right: 10px; /*margenes dentro de la cabecera*/
+    margin-top: 5px; /*margen dentro de la cabecera*/
+}
+
+/*establece estilo a la barra de navegacion*/
+.navbar ul{
+    background-color: rgb(0, 0, 0); /*colo de fondo*/
+    list-style: none; /*elimina los marcadores de la lista*/
+    display: flex; /*crea un contenedor que permite*/
+    justify-content: flex-start; /*los botones se distribuyen de manera*/
+    padding: 0; /*espaciado interno*/
+    margin: 0; /* margente entre la barra y el header*/
+}
+
+/*establece estilo a los botones*/
+.btn-nav{
+    background-color: rgb(194, 149, 2); /*color del fondo del boton*/
+    color: rgb(194, 149, 2); /*color del texto del boton*/
+    border: 1px solid rgb(0, 0, 0); /*elimina el borde que estaba predeterminado en los botones*/
+    padding: 10px 20px; /*es el espacio interno entre los botones*/
+    margin: 10px 80px; /*separa los botones*/
+    font-size: 16px; /*tamaño de la fuente*/
+    cursor: pointer; /*cambia el cursor a una mano cuando pasa por encima del boton*/
+    text-decoration: none;
+    color: rgb(194, 149, 2);
+}
+
+/*establece estilo a los botones*/
+.btn-nav:hover{
+    background-color: rgb(2, 2, 1); /*cambia el color de fondo*/
+    color: rgb(194, 149, 2); /*cambia el color del texto*/
+    border: 1px solid rgb(194, 149, 2); /*elimina el borde que estaba predeterminado en los botones*/
+}
+
+
+
+  /*establece estilo a los botones*/
+.contenedor{
+    display: flex;
+    width: 100vw;
+}
+
+.articulo{
+    background-color: rgb(194, 149, 2);
+    flex: 3;
+    padding: 20px;
+    color: rgb(0, 0, 0); /*cambia el color del texto*/
+}
+
+.pie{
+    background-color: rgb(0, 0, 0);
+    color: rgb(194, 149, 2); /*cambia el color del texto*/
+}
+
+.propaganda{
+    background-color: rgb(0, 0, 0);
+    flex: 1;
+    padding: 20px;
+    color: rgb(194, 149, 2); /*cambia el color del texto*/
+}
+
+.body{
+    margin: 0;
+    margin: color;
+}
